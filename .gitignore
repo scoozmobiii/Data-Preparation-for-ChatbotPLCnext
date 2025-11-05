@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables - สำคัญมาก!
+.env
+
+# Generated files (ไฟล์ที่สร้างจากโค้ด อาจไม่จำเป็นต้องเก็บ)
+# chunks_for_embedding.csv
